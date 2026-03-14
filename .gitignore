@@ -1,0 +1,55 @@
+# ─── Secrets & Environment ────────────────────────────────────────────────────
+.env
+.env.*
+
+# ─── Python / Node runtimes ───────────────────────────────────────────────────
+__pycache__/
+*.py[oc]
+.venv/
+node_modules/
+*.log
+
+# ─── Root-level project files (not for showcase) ──────────────────────────────
+PLAN.md
+AI-Pitch-Analyzer.md
+.python-version
+pyproject.toml
+uv.lock
+
+# ─── Lock files, manifests & build output ─────────────────────────────────────
+hackathon/backend/uv.lock
+hackathon/backend/pyproject.toml
+hackathon/backend/run.sh
+hackathon/frontend/bun.lock
+hackathon/frontend/package.json
+hackathon/frontend/dist/
+hackathon/backend/*.db
+
+# ─── Backend: internal docs ────────────────────────────────────────────────────
+hackathon/PLAN.md
+hackathon/AI-Pitch-Analyzer.md
+hackathon/backend/README.md
+hackathon/frontend/README.md
+
+# ─── Backend: all working source (routes, services, core wiring) ──────────────
+hackathon/backend/src/models/
+hackathon/backend/src/schemas/
+
+# ─── Frontend: all working source (pages, routing, API layer, styles) ─────────
+
+hackathon/frontend/src/App.css
+hackathon/frontend/src/main.tsx
+hackathon/frontend/src/index.css
+hackathon/frontend/vite.config.ts
+
+# ─── Design (keep only the brief image, hide rest) ────────────────────────────
+hackathon/design/
+
+# ─── Misc assets ──────────────────────────────────────────────────────────────
+hackathon/frontend/src/assets/
+
+# ─── IDE / OS ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
