@@ -9,7 +9,7 @@ __pycache__/
 node_modules/
 *.log
 
-# ─── Root-level project files (not for showcase) ──────────────────────────────
+# ─── Root-level project files  ──────────────────────────────
 PLAN.md
 AI-Pitch-Analyzer.md
 .python-version
@@ -25,28 +25,27 @@ hackathon/frontend/package.json
 hackathon/frontend/dist/
 hackathon/backend/*.db
 
-# ─── Backend: internal docs ────────────────────────────────────────────────────
+# ─── Backend ────────────────────────────────────────────────────
 hackathon/PLAN.md
 hackathon/AI-Pitch-Analyzer.md
 hackathon/backend/README.md
 hackathon/frontend/README.md
 
-# ─── Backend: all working source (routes, services, core wiring) ──────────────
-hackathon/backend/src/models/
-hackathon/backend/src/schemas/
+# ─── Backend ──────────────
+hackathon/backend/src/main.py
 
-# ─── Frontend: all working source (pages, routing, API layer, styles) ─────────
 
+# ─── Frontend ─────────
+hackathon/frontend/src/pages/
+hackathon/frontend/src/lib/
+hackathon/frontend/src/App.tsx
 hackathon/frontend/src/App.css
 hackathon/frontend/src/main.tsx
 hackathon/frontend/src/index.css
 hackathon/frontend/vite.config.ts
 
-# ─── Design (keep only the brief image, hide rest) ────────────────────────────
+# ─── Design ────────────────────────────
 hackathon/design/
-
-# ─── Misc assets ──────────────────────────────────────────────────────────────
-hackathon/frontend/src/assets/
 
 # ─── IDE / OS ─────────────────────────────────────────────────────────────────
 .DS_Store
